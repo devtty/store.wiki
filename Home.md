@@ -1,1 +1,1 @@
-Welcome to the store wiki!
+Welcome to the store wiki
