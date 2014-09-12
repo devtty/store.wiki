@@ -27,7 +27,7 @@ insert into `standalone.xml` or `domain.xml`
         <login-module code="Database" flag="required">
             <module-option name="dsJndiName">java:jboss/datasources/storeDS</module-option>
             <module-option name="principalsQuery">SELECT pass FROM ST_USER WHERE login=?</module-option>
-            <module-option name="rolesQuery">SELECT role FROM ST_USER WHERE login=?</module-option>
+            <module-option name="rolesQuery">SELECT role, 'Roles' FROM ST_USER WHERE login=?</module-option>
         </login-module>
     </authentication>
 </security-domain>
