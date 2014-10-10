@@ -1,4 +1,6 @@
-http://activiti.org/userguide/index.html#cdiintegration
+# Links
+* http://activiti.org/userguide/index.html#cdiintegration
+* http://www.bpm-guide.de/2011/09/17/build-your-own-activiti-task-explorer-with-cdi-and-jsf-2/
 
 # Tasks
 * check holiday
