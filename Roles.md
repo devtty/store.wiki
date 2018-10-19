@@ -1,10 +1,10 @@
 Role |   |
 -----|-----|
-[Accounting](Role_Accounting)|
-Client|
+[ADMIN](Role_Admin)|
+[CUSTOMER](Role_Customer)|
 Internal|
-Storage|
-Supervisor|
+[STORAGE](Role_Storage)|
+[SUPERVISOR](Role_Supervisor)|
 User|
 
 # References in legacy sources
