@@ -1,11 +1,10 @@
-Role |   |
------|-----|
-[ADMIN](Role_Admin)|
-[CUSTOMER](Role_Customer)|
-Internal|
-[STORAGE](Role_Storage)|
-[SUPERVISOR](Role_Supervisor)|
-User|
+Role                         | Items | Collections | Consolidation | Contracts | Contractors | Clients | Store |
+-----------------------------|:-----:|:-----------:|:-------------:|:---------:|:-----------:|:-------:|:-----:|
+[INTERNAL](Role_Internal)    | ✔️ | ✔️ |
+[STORAGE](Role_Storage)      | ✔️ | ✔️ |
+[SUPERVISOR](Role_Supervisor)| ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ 
+[CLIENT](Role_Client)        | ✔️ | ✔️ |
+[ACCOUNTING](Role_Accounting)|     |   | ✔️ | ✔️ | ✔️ |
 
 # References in legacy sources
 
