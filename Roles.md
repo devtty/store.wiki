@@ -1,4 +1,4 @@
-Role                         | Items | Collections | Consolidation | Contracts | Contractors | Clients | Store |
+Role                         | Items | Collections | Consolid. | Contract | Contractor | Client | Store |
 -----------------------------|:-----:|:-----------:|:-------------:|:---------:|:-----------:|:-------:|:-----:|
 [INTERNAL](Role_Internal)    | ✔️ | ✔️ |
 [STORAGE](Role_Storage)      | ✔️ | ✔️ |
